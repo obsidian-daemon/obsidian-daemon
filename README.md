@@ -12,8 +12,8 @@ I design and deploy resilient, production-grade business automations using **Mak
 ---
 
 #### Verified Credentials
-* **Make Academy — Basics** · [Verify on Credly](https://www.credly.com/users/YOUR-CREDLY-HANDLE)
-* **Make Academy — Foundation** · [Verify on Credly](https://www.credly.com/users/YOUR-CREDLY-HANDLE)
+* **Make Academy — Basics** · [Verify on Credly](https://www.credly.com/badges/390f0f4d-42e2-475d-ba64-9bf000d0aa67/public_url)
+* **Make Academy — Foundation** · [Verify on Credly](https://www.credly.com/badges/d4ce2811-af9d-4fbc-8b5e-4b209673e262/public_url)
 
 ---
 
